@@ -1,0 +1,10 @@
+graph,variant,relation,compact_status,variant_status,compact_models,variant_models,passed,note
+path3,pairwise,projected-equivalent,SAT,SAT,12,12,yes,same projected assign/2 models
+path3,auxiliary,projected-equivalent,SAT,SAT,12,12,yes,same projected assign/2 models
+path3,symmetry,satisfiability-preserving,SAT,SAT,12,4,yes,model count may drop by color-symmetry selection
+triangle,pairwise,projected-equivalent,SAT,SAT,6,6,yes,same projected assign/2 models
+triangle,auxiliary,projected-equivalent,SAT,SAT,6,6,yes,same projected assign/2 models
+triangle,symmetry,satisfiability-preserving,SAT,SAT,6,2,yes,model count may drop by color-symmetry selection
+k4,pairwise,projected-equivalent,UNSAT,UNSAT,0,0,yes,same projected assign/2 models
+k4,auxiliary,projected-equivalent,UNSAT,UNSAT,0,0,yes,same projected assign/2 models
+k4,symmetry,satisfiability-preserving,UNSAT,UNSAT,0,0,yes,model count may drop by color-symmetry selection
